@@ -2,6 +2,8 @@
 
 **版本：vNext 设计提案（2026-11-05）** · **状态：尚未通过比较实验验证** · **用途：中文非虚构、技术长文、经验分享、演讲与口播/对谈稿的写作和审稿**
 
+**整合候选版**在 [primitives 写作模块](https://github.com/mayf3/primitives/blob/main/domains/writing/README.md)维护，效果待验证。按[试装说明](https://github.com/mayf3/primitives/blob/main/domains/writing/README.md#install)可独立安装 [writing-primitives](https://github.com/mayf3/primitives/blob/main/domains/writing/skills/writing-primitives/SKILL.md)（写作与审稿）或 [natural-chinese-voice](https://github.com/mayf3/primitives/blob/main/domains/writing/skills/natural-chinese-voice/SKILL.md)（中文语感与对谈）。旧稿、提案和原有运行方式均不随之迁移，两版内容不保证等价。具体差异见[迁移记录](https://github.com/mayf3/primitives/blob/main/domains/writing/MIGRATION.md)。
+
 > **先找真正影响作品目标的问题，再使用足够少的结构；以最小修改改善文本，同时保护事实、作者意图、独特表达和此前已成立的部分。**
 
 Writing Primitives 不是写作的完整本体（ontology）、自动打分器，也不是必须填满字段的七张表。它是供作者和 AI 编辑按需使用的**轻量编辑中间表示（Writing IR）**和**可回归的修改协议**。其价值取决于最终是否减少误诊、误改、返工，能否保留作者自己的判断与声音；方法自身尚未被实验证明。
